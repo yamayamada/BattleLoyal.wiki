@@ -1,4 +1,6 @@
 # メイドロイヤル 仕様書
+## 制作に関して
+* [制作に関して](https://github.com/yamayamada/BattleLoyal/wiki/%E5%88%B6%E4%BD%9C%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)
 ## ゲームシステム
 * [操作方法](https://github.com/yamayamada/BattleLoyal/wiki/%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)
 
