@@ -1,8 +1,11 @@
+# メイドロイヤル 仕様書
+## ゲームシステム
+* [操作方法](https://github.com/yamayamada/BattleLoyal/wiki/%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)
 
-***
-**キャラクター**
+
+## キャラクター
 * [MID-3](https://github.com/yamayamada/BattleLoyal/wiki/%E8%AD%A6%E5%82%99%E3%83%AD%E3%83%9C%E3%80%80MID-3)
 * [クック・クイネラ](https://github.com/yamayamada/BattleLoyal/wiki/%E6%96%99%E7%90%86%E4%BA%BA%E3%80%80%E3%82%AF%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%82%A4%E3%83%8D%E3%83%A9)
 * [アイリス](https://github.com/yamayamada/BattleLoyal/wiki/%E5%BA%AD%E5%B8%AB%E3%80%80%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9)
 * [ルー](https://github.com/yamayamada/BattleLoyal/wiki/%E6%8E%83%E9%99%A4%E4%BF%82%E3%80%80%E3%83%AB%E3%83%BC)
-***
+
