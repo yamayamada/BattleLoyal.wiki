@@ -2,7 +2,7 @@
 ## 制作に関して
 * [制作に関して](https://github.com/yamayamada/BattleLoyal/wiki/%E5%88%B6%E4%BD%9C%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)
 * [制作メンバー](https://github.com/yamayamada/BattleLoyal/wiki/%E5%88%B6%E4%BD%9C%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
-* [進捗管理表]https://github.com/yamayamada/BattleLoyal/wiki/%E9%80%B2%E6%8D%97%E7%AE%A1%E7%90%86%E8%A1%A8)
+* [進捗管理表](https://github.com/yamayamada/BattleLoyal/wiki/%E9%80%B2%E6%8D%97%E7%AE%A1%E7%90%86%E8%A1%A8)
 ## ゲームシステム
 * [操作方法](https://github.com/yamayamada/BattleLoyal/wiki/%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)
 
