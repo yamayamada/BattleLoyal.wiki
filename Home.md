@@ -1,1 +1,2 @@
-Welcome to the BattleLoyal wiki!
+こちらはメイドロイヤルのwikiになります。
+各仕様書へは右のサイドバーから遷移できます
