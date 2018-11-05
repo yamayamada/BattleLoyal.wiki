@@ -4,8 +4,7 @@
 * [制作メンバー](https://github.com/yamayamada/BattleLoyal/wiki/%E5%88%B6%E4%BD%9C%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC)
 * [進捗管理表](https://github.com/yamayamada/BattleLoyal/wiki/%E9%80%B2%E6%8D%97%E7%AE%A1%E7%90%86%E8%A1%A8)
 ## ゲームシステム
-* [ゲームシステム]
-(https://github.com/yamayamada/BattleLoyal/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
+* [ゲームシステム](https://github.com/yamayamada/BattleLoyal/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
 * [世界観](https://github.com/yamayamada/BattleLoyal/wiki/%E4%B8%96%E7%95%8C%E8%A6%B3)
 * [操作方法](https://github.com/yamayamada/BattleLoyal/wiki/%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)
 * [ミソボンシステム（仮）](https://github.com/yamayamada/BattleLoyal/wiki/%E3%83%9F%E3%82%BD%E3%83%9C%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%88%E4%BB%AE%EF%BC%89)
