@@ -6,7 +6,7 @@
 ## ゲームシステム
 * [ゲームシステム](https://github.com/yamayamada/BattleLoyal/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
 * [操作方法](https://github.com/yamayamada/BattleLoyal/wiki/%E6%93%8D%E4%BD%9C%E6%96%B9%E6%B3%95)
-* [ミソボンシステム（仮）](https://github.com/yamayamada/BattleLoyal/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
+* [ミソボンシステム（仮）](https://github.com/yamayamada/BattleLoyal/wiki/%E3%83%9F%E3%82%BD%E3%83%9C%E3%83%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%88%E4%BB%AE%EF%BC%89)
 
 
 ## キャラクター
