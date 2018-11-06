@@ -16,3 +16,5 @@
 * [アイリス](https://github.com/yamayamada/BattleLoyal/wiki/%E5%BA%AD%E5%B8%AB%E3%80%80%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9)
 * [ルー](https://github.com/yamayamada/BattleLoyal/wiki/%E6%8E%83%E9%99%A4%E4%BF%82%E3%80%80%E3%83%AB%E3%83%BC)
 
+## 議事録
+* [MTG_11.06_議事録](MTG_11.06_議事録)
